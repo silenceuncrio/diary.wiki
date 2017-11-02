@@ -30,6 +30,7 @@
   - 再從 mksdcard.sh 出發
   - 修改 ucl2.xml
   - dual image a 和 b 均可開機
+  - eMMC 用的 `/etc/fw_env.config`
 - 20171026
   - rc.local 繼續前進
   - hw_mcsv 和 serialno 的 init bug
