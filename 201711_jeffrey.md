@@ -52,7 +52,18 @@
 ---
 
 - 20171114
+  - CTC 的客製化需求來囉
+  - basic configuration of angular-chart.js for 'Usage Display'
+  - 'Hourly Usage' display style and data structure
+  - (Azuretec) Add one special way to put their own logo and would not overwrite by further firmware upgrade
+  - modify the firmwareupgrade to cowork with rc.local
 - 20171115
+  - add one special way to put 'Azuretec' own logo and would not overwrite by further firmware upgrade
+  - fix the bug about the wrong compile flag for 'vcom.cgi'
+  - remove the logic protection about the 'Subnet' field
+  - add 'GPS Time' field according compile flag 'PROSRC_GNSS'
+  - explicit type convert to U08, U16
+    - old way cause problem
 - 20171116
 - 20171117
 
