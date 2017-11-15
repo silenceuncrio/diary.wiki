@@ -32,12 +32,29 @@
 ---
 
 - 20171106
+  -  vlan 的 web page
 - 20171107
+  - prevent duplicate 'Subnet' setting among all 'Tag Base' VLAN setting except 'NONE' Subnet
+  - 修正了 rip 的模組
 - 20171108
+  - refactoring the 'VLAN Subnet' web page
+    - rename to 'Subnet'
+    - entry of 'Subnet' from 'NET2', 'NET3'... to 'NET8'
+  - web ui 繪圖的需求 survey
 - 20171109
+  - 依據各 icos module 的 compile flag 來整理 webcgi 的 makefile
+  - 先上一份有支援 `Angular Chart` 的 code 方便後續作業
 - 20171110
+  - 參考 ariel 的 LTE Usage Display
+  - menu 先定版
+  - 幫忙回一下 nautilus 對於 RIP 的疑問
 
 ---
+
+- 20171114
+- 20171115
+- 20171116
+- 20171117
 
 
 
