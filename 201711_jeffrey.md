@@ -65,7 +65,10 @@
   - explicit type convert to U08, U16
     - old way cause problem
 - 20171116
+  - implement 'Real Time' usage display
+  - finish 'Usage Display' web page
 - 20171117
+  - CTCU 網頁客製化收工
 
 
 
