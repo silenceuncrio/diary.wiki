@@ -71,6 +71,33 @@
 - 20171117
   - CTCU 網頁客製化收工
 
+---
+
+- 20171120
+  - 這禮拜是 v1.60 的 release 周
+  - 修一下 Usage Display 的 bug
+  - web ui 的 menu tree 需要跟 compile flag 連動
+  - vlan_lanst.cgi 漏了 apply
+  - 'LAN/Subnet' 這 web page 原本是跟兩個 CGI 有關係, 目前整併成一隻 vlan_lan_control.cgi
+  - 2 port 的 vlan web page 有些小問題
+  - 這次的 RIP web page 有些選項要先隱藏
+    - redistribute OSPF
+    - redistribute BGP
+    - Redistribute default routes
+      - redistribute zebra 的 static route, 不過目前並沒有透過 zebra 來設定 static route
+- 20171121
+  - 幫 RIP web page 再多作一些說明
+  - resolved [M300 0000528]: 當選擇Full時, 其完整網址要去掉https://才會有作用, 這部分請提示在Web或是user manual.
+  - resolved [M300 0000538]: Auto, LTE only 都有 RIP, 但是 ETH only 沒有 RIP 封包
+  - Azuretec 的特別需求 寫個使用說明
+    - Add one special way to put their own logo and would not overwrite by further firmware upgrade
+  - 應觀眾要求加了每兩秒計算一次 usage difference 的圖到 Usage Display 去
+- 20171122
+  - Usage Display 再加強一下
+  - Usage Display web page 一開始的 nav tab 不需要 login, 調整一下
+  - reboot.js 重新載入 index.html 的方式要修正一下, 否則只是呼叫到 angular route
+- 20171123
+- 20171124
 
 
 
