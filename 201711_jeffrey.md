@@ -97,6 +97,12 @@
   - Usage Display web page 一開始的 nav tab 不需要 login, 調整一下
   - reboot.js 重新載入 index.html 的方式要修正一下, 否則只是呼叫到 angular route
 - 20171123
+  - 讓使用者知道 eth1 代表著 WAN Ethernet
+  - 玩一下 D3.js
+  - 玩一下 Angular
+  - Usage Display 小修改
+  - update 跟自己有關的 release note
+  - 幫忙把 GPS Config 換個 menu group, 要記得換 group icon
 - 20171124
 
 
