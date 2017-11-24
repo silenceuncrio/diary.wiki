@@ -104,7 +104,7 @@
   - update 跟自己有關的 release note
   - 幫忙把 GPS Config 換個 menu group, 要記得換 group icon
 - 20171124
-
-
+  - 驗證 CTCU v1.60 版本的正確性
+  - v1.60 各個 firmware 要有對應的 mfgtool
 
 
