@@ -9,3 +9,43 @@
 |-|[18](20170918_jeffrey)|[19](20170919_jeffrey)|[20](20170920_jeffrey)|[21](20170921_jeffrey)|[22](20170922_jeffrey)|-|
 |-|[25](20170925_jeffrey)|[26](20170926_jeffrey)|[27](20170927_jeffrey)|[28](20170928_jeffrey)|[29](20170929_jeffrey)| | |
 
+---
+
+- 20170901
+  - 繼續 ospf - RFC 2328 - OSPF Version 2
+
+---
+
+- 20170904
+  - review RFC 2328 - OSPF Version 2
+- 20170906
+  - Improve the 'Firmware' web page
+    - after firmware upgrade succeeded, keep sending dummy request to prevent session timeout
+    - after firmware upgrade succeeded, even user refresh the web page or re-login, the firmware page still remind the user to reboot the device
+  - 直接來看 quagga 提供的 OSPF 範例吧
+- 20170907
+  - Fix mantis issue 502: We need a way to prevent FirmwareUpgrade.sh be called again while it is busy
+  - 'OSPF' ICOS module implementing
+    - let the proscend 'make menuconfig' recognize it
+  - 'OSPF' ICOS module implementing
+    - add 'MODULE_OSPF' into moduleInitAry[]
+    - add ospfModule
+    - add factory default configuration
+    - in ospfModule._notify
+      - PRO_EVENT 'ICOS_UCAST_MODULE_APPLY' not implement yet
+- 20170908
+  - 下禮拜五之前先以 planet 為優先
+  - Add 'UPnP' feature at Web UI: Service/UPnP
+
+---
+
+- 20170911
+- 20170912
+- 20170913
+- 20170914
+- 20170915
+
+
+
+
+
