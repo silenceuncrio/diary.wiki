@@ -40,10 +40,16 @@
 ---
 
 - 20170911
+  - According to 'PROSRC_GNSS' to display the 'GPS Config' function
 - 20170912
+  - 'OSPF_2G' ICOS module implementing
+    - let the proscend 'make menuconfig' recognize it
 - 20170913
+  - 陪產假
 - 20170914
+  - 陪產假
 - 20170915
+  - 陪產假
 
 
 
