@@ -111,6 +111,18 @@
 ---
 
 - 20171127
+  - 今天還要 release v1.61 - 幫忙測試 Planet v1.61 版本
+    - 修一下 CTCU 給的底圖
+    - 產生 release v1.61 各版本相對應的 mfgtool
+  - emmc
+    - setup a Proscend image for emmc
+    - 先做 image generation for firmware upgrade
+    - 解析一下目前相關的架構
+    - 修正 scripts/firmware_to_mfg_files.sh 以便同時相容 nandflah 與 emmc
+    - 目前 compile 完成後會看到 m300e_20171127085459.img
+    - 利用 firmware_to_mfg_files.sh 解出 mfgtool 需要的 files
+    - 燒錄
+    - 開機成功
 - 20171128
 - 20171129
 - 20171130
