@@ -124,7 +124,15 @@
     - 燒錄
     - 開機成功
 - 20171128
+  - emmc 的 firmware upgrade process
+  - Different firmware upgrade script for different storage memory type
 - 20171129
+  - 透過 web upgrade 做了幾次都成功了
+  - nandflash 的 FirmwareUpgrade.sh 部分也稍微整理一下
+  - implement the firmware upgade for eMMC storage memory
+  - suppose the model with eMMC is m400 for current image
+  - 準備 proposal - eMMC Storage Memory
+  - nothing necessary to patch in current firmware with NAND Flash storage memory
 - 20171130
 
 
