@@ -134,6 +134,9 @@
   - 準備 proposal - eMMC Storage Memory
   - nothing necessary to patch in current firmware with NAND Flash storage memory
 - 20171130
+  - 繼續補強 proposal - eMMC Storage Memory
+  - 打電話安排一下 林內熱水器 維修事宜
+  - 寫一下假卡 1405 ~ 1805 4HR
 
 
 
