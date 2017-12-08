@@ -12,14 +12,44 @@
 ---
 
 - 20171201
-
+  - 再補充一下 proposal - eMMC Storage Memory
+  - M300 周會
+  - emmc 機種的 model name 定案了
+  - code control by PROSRC_BRCTL_LAN2:
+    - status: hide 'WAN Ethernet'
 ---
 
 - 20171204
+  - 繼續 OSPF 進度
+  - 確定能在 lan 端使用 Wireshark 抓到 OSPF packet
+  - 之前自己的 implementing 對 ospf 的 configuration 有所誤解
+    - 決定只要是 no 開頭的 OSPF command 都不用
+  - enable the OSPF compile flag
+  - fix some OSPF configuration file error
+  - add a `ACCEPT` rule for RIP and OSPF in chain `APP_IN`
+  - 終於看到除了 Hello Packet (1) 之外的 packet 了
+  - add the debug command to help debug the OSPF
+  - 讓 OSPF 的 web page 多一些描述好讓使用者知道自己在設定什麼東西
+    - more user friendly the OSPF web page
+    - show 'Redistribute OSPF routes' option in RIP web page
 - 20171205
+  - emmc 版本要準備給 morris 拿去做環溫測試了
+  - let the mfgtool support up to 4 device at same time
+  - fix mantis issue 597: GPS sync time did not hide from "Manual" mode
+  - update wiki 上的 proposal - OSPF
+  - fix mantis issue 589: [RIP] add same interface RIP
+  - prevent 'the duplicate interface name' and 'the duplicate prefix ip address'
+  - 從 morris 那邊整理了一個搭載 eMMC 的 M300 讓 borchen 拿回去做測試
 - 20171206
+  - 幫忙設計一下 CXR 的 logo 在 banner 上的呈現
+  - prepare the customization for cxr
+  - according CID to handle the customization: CXR added - CID: 070
+  - CXR 已經確認了我們對於他們的 logo 在 banner 上的呈現
 - 20171207
+  - update wiki 上的 proposal - OSPF
 - 20171208
+  - add new field 'SIM Priority' at 'Dual SIM' web page
+  - add 'SMS Action' sub configuration at 'SMS' web page
 
 ---
 
