@@ -76,8 +76,26 @@
     - 停止調查 後續由 aaron 負責
   - 繼續擴充內容 - Manufacturing Tool
 - 20171215
+  - 整理一下 proposal - Manufacturing Tool
+  - for customer 'CTCU': add profiles for 'eMMC' storage memory
+  - let git ignores some local files
 
 ---
+
+- 20171218
+- 20171219
+- 20171220
+- 20171221
+- 20171222
+
+---
+
+- 20171225
+- 20171226
+- 20171227
+- 20171228
+- 20171229
+
 
 
 
