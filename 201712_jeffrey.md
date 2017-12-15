@@ -58,8 +58,23 @@
 ---
 
 - 20171212
+  - change the order of the tabs in 'SMS' web page
+  - change the order of the actions' lable at 'SMS' web page
+  - image types support the mfgtools
+  - 準備 proposal - Manufacturing Tool
 - 20171213
+  - memory leaking
+    - 昨天的 V1.59 和 V1.61 放了一個晚上都沒看到吃記憶體的現象
+    - 一樣的測試方式從 V1.61 往後追
+    - 下班前準備跨夜的 memory leak 測試
+  - 持續擴充內容 - Manufacturing Tool
+  - 今年的健康檢查自費項目還是保留基本的 A + B 就是血液方面的加項
 - 20171214
+  - memory leaking
+    - 看一下昨天下班前跨夜的 memory leak 測試
+    - memory leak 的調查調整一下方向
+    - 停止調查 後續由 aaron 負責
+  - 繼續擴充內容 - Manufacturing Tool
 - 20171215
 
 ---
