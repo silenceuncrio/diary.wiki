@@ -90,9 +90,37 @@
   - change a way to stop/start the bgpd
   - change a way to stop/start the zebra, ripd and ospfd
 - 20171219
+  - 寫 BGP 的 proposal
+  - add a match rule for accessing the BGP packet for wan interface
+  - now the RIP and OSPF support the 'Redistribute BGP routes' feature
 - 20171220
+  - 回憶一下 posix message queue
+  - 來作 Azuretec web integration
+  - rename azWlanModule
+  - Azuretec web integration:
+    - add menu
+    - add 'status' page
+    - add 'information' page
+    - add az_info.cgi
+    - add az_system.cgi
 - 20171221
+  - 繼續 Azuretec web integration
+  - Azuretec web integration:
+    - rename the menu group name from 'Azuretec' to 'Wi-Fi Board'
+    - move the menu group 'Wi-Fi Board'
+    - change style of 'Information' page
+    - change style of 'Status' page
+    - add 'System' page
+    - add 'Network' page
+    - add 'Wireless' page
+  - sync multi-language files
 - 20171222
+  - 再補一下 BGP 的 proposal 內容
+  - turn on 'PROSRC_OSPF_2G' compile flag in 'LITE' device
+  - move 'NAT' feature from menu group 'LAN' to menu group 'Service'
+  - Azuretec web integration:
+    - rename the menu group name from 'Wi-Fi Board' to 'Radio'
+    - move the menu group 'Radio'
 
 ---
 
