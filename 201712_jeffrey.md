@@ -83,6 +83,12 @@
 ---
 
 - 20171218
+  - add the web ui for 'SNAT'
+  - add 'BGP' function
+  - enable the 'BGP' function on all customer-profiles
+  - remove the previous mfgtools image when generate it
+  - change a way to stop/start the bgpd
+  - change a way to stop/start the zebra, ripd and ospfd
 - 20171219
 - 20171220
 - 20171221
