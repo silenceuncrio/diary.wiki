@@ -125,9 +125,26 @@
 ---
 
 - 20171225
+  - add 'IP Alias' function
+  - 準備 IP Alias 的 proposal
 - 20171226
+  - modify kernel configuration - "IP: GRE tunnels over IP"
+  - change the default 'hw_mcsv':
+  - 邊整理 GRE tunnels over IP proposal 邊理解該功能
+  - add 'PROSRC_GRE' compile flag for GRE function
+  - add MODULE_GRE icos module
 - 20171227
+  - add GRE web page
+  - implement the apply function of MODULE_GRE icos module
+  - update jeffrey part to release note
+  - add a `ACCEPT` rule for GRE in chain `APP_IN`
+  - the 'top.html' will be made by 'top.html.src' according the following compile flag
+  - change the css of customer 'ctcu' and 'scr'
+  - (Azuretec) Combine ICON tool+CFile tool into one tool for production
 - 20171228
+  - (Azuretec) Combine ICON tool+CFile tool into one tool for production
+  - Implement the 'Dealer Customization' function only for our dealer customer
+  - Dealer Customization 的 proposal 也準備好了
 - 20171229
 
 
