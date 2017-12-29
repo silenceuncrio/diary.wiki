@@ -146,6 +146,9 @@
   - Implement the 'Dealer Customization' function only for our dealer customer
   - Dealer Customization 的 proposal 也準備好了
 - 20171229
+  - if the verstin of factory config is newer than the saved one in memory storage, use the factory one
+  - the 'top.html' will be made by 'top.html.src' according the following compile flag
+  - 新增工作 VPN: PPTP
 
 
 
