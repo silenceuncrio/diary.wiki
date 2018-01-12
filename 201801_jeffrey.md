@@ -35,7 +35,28 @@
   - 整理了一個 project - https://github.com/silenceuncrio/laravel_1
     - 利用 laradock 可以很快的建立出 laravel 的工作環境
 - 20180105
+  - reserve the ppp unit number for pptpd
+  - correct the ppp unit number order for pptpd
+  - turn on the compile flag 'PROSRC_PPTPD' for all customer profiles
 
 ---
+
+- 20180108
+fix pptpd compile error
+modify the web ui for 'Dual APN'
+modify the 'Dual APN' web page according to original designer
+- 20180108
+review
+- 20180110
+remove the whole menu group 'WAN' when 'PROSRC_2APN' defined
+add web ui for 'L2TP'
+- 20180111
+change a way of c preprocessor to wrap wan menu group
+- 20180112
+
+---
+
+
+
 
 
