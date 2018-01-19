@@ -9,6 +9,7 @@
 | | |[02](20180102_jeffrey)|[03](20180103_jeffrey)|[04](20180104_jeffrey)|[05](20180105_jeffrey)|-|
 |-|[08](20180108_jeffrey)|[09](20180109_jeffrey)|[10](20180110_jeffrey)|[11](20180111_jeffrey)|[12](20180112_jeffrey)|-|
 |-|[15](20180115_jeffrey)|[16](20180116_jeffrey)|[17](20180117_jeffrey)|[18](20180118_jeffrey)|[19](20180119_jeffrey)|-|
+|-|[22](20180122_jeffrey)|[23](20180123_jeffrey)|[24](20180124_jeffrey)|[25](20180125_jeffrey)|[26](20180126_jeffrey)|-|
 
 ---
 
@@ -54,10 +55,32 @@ add web ui for 'L2TP'
 - 20180111
 change a way of c preprocessor to wrap wan menu group
 - 20180112
+  - M360 的案子要開工囉
+  - https://learninglaravel.net/ - 已加入會員
 
 ---
 
-
-
+- 20180115
+  - 進行 DRAM 的 debug
+  - m360 開機訊息 - https://gist.github.com/silenceuncrio/a01f33e56887efd4d76e30a36b3bcd4a
+  - 目前的 uboot env
+  - 在 m360 uboot 的 source code 找到 DUAL_IMAGE_SUPPORT 的 define
+- 20180116
+  - uboot 的 cross compile toolchain 奮鬥
+  - 確認 mitrastar 提供的 toolchain 只適合 32-bit 的 ubuntu 做使用
+  - make menuconfig 進去把 Dual Image 打開 - compile 不過
+  - 試著 load uboot 並 write to Flash 就把板子玩掛了
+  - flush credentials first then append the entries we needed
+- 20180117
+  - 64位元ubuntu運行32位元程式
+  - openwrt compile 環境保持 64bit 的開發環境
+- 20180118
+  - mitrastart 在現場跟我又玩掛了一片板子
+  - 修正 Dual Image compile 錯誤
+  - APSoC SDK 5.0.0.0 User’s Manual - How to enable Dual Image support
+- 20180119
+  - 跑了一趟 盟創
+  - 解決 - build 出一個把板子搞壞的 uboot.img
+---
 
 
