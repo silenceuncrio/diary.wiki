@@ -83,4 +83,26 @@ change a way of c preprocessor to wrap wan menu group
   - 解決 - build 出一個把板子搞壞的 uboot.img
 ---
 
+- 20180122
+  - trace m360 uboot
+- 20180123
+  - 參考 MitraStart 的 ReadMe.docx
+  - 從 GitLab checkout 下來的 M360P 目前 make 會失敗
+    - aaron 修正了 Dockerfile 解決了該問題
+    - Add en_US.UTF-8 locale to avoid toolchain compile error
+  - 參考 openwrt生成固件firmware过程
+- 20180124
+  - trace m360 image 產出的步驟
+  - 整理出產出 image 的主流程
+  - 記錄 M360P image 的產出主流程
+- 20180125
+  - 目前已經可以整出一包 proscend image for m360 upgrade
+- 20180126
+  - 搞定 m360 linux bootup
+
+---
+
+
+
+
 
