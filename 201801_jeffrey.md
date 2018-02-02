@@ -103,6 +103,28 @@ change a way of c preprocessor to wrap wan menu group
 
 ---
 
+- 20180129
+  - add quagga package for 'BGP' function
+  - workaroud the 'keepalived' package
+  - turn on 'openssl-util' - open source SSL toolkit (utility)
+- 20180130
+  - 想知道 mitrastar 怎麼透過 web ui 來做 firmware upgrade
+  - 試用 sysupgrade
+  - sysupgrade 正常的動作需要 /lib/upgrade/
+  - let the web module support the 'HTTPD' only currently
+  - jffs2_build_filesystem() 耗時 86.820 - 15.156 = 71.664 秒
+    - 第二次開機之後就快了 - jffs2 is ready
+  - now we can generate the firmware image for proscend web ui upgrade
+   - web ui firmware upgrade not implement yet
+     - please use 'image/sysupgrade.bin' via uboot currently
+       - 'image/M360-P-<date code>.img' is combined from sysupgrade.bin and our mcsv
+- 20180131
+  - add 'bash' package and enable it
+  - add 'jq' package and enabel it
+  - modify the firmware image generation step
+  - generate '/tmp/etc/sysinfo.txt'
+    - some variable with "todo" value means that they need to do
+
 
 
 
