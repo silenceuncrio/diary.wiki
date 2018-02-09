@@ -21,9 +21,22 @@
   - give 'ICOS_Apply()' the 'sync()' ability
     - remove the sync() from web cgi
     - SysCopyFile() have the 'sync()' ability but not every icos module use it
+---
 
+- 20180205
+  - trace linux mtd driver
+- 20180207
+  - before fork and exec 'sysupgrade' to upgrade the firmware, touch '/tmp/failsafe' first
+  - modify web page:
+    - remove 'SIM Card' field from 'Status' page
+    - remove 'Connect Retry Number' field from 'Dual APN' page
+- 20180208
+  - 對於 linux kernel 的 trace 目前有些小心得
+- 20180209
+  - change field lable 'WAN' to 'LAN 4' while product profile 'LITE' applied
 
 ---
+
 
 
 
