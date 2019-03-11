@@ -10,4 +10,17 @@
 |-|[04](20190304_jeffrey)|[05](20190305_jeffrey)|[06](20190306_jeffrey)|[07](20190307_jeffrey)|[08](20190308_jeffrey)|-|
 |-|[11](20190311_jeffrey)|[12](20190312_jeffrey)|[13](20190313_jeffrey)|[14](20190314_jeffrey)|[15](20190315_jeffrey)|-|
 
+- 4
+  - 寫 物聯網通訊技術剖析與市場趨勢 的心得報告
+  - use ICOS_CheckPrivilege to check web login
+  - Fix PPTP LED
+  - apply reactstrap: Easy to use React Bootstrap 4 components
+- 5
+  - apple 要繳年費
+  - according to the actual testing to modify the time related calculation for progress bar
+- 6
+  - multi wan related modification
+  - speed up the redirect action
+- 7
+- 8
 
