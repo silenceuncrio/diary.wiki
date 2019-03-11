@@ -21,6 +21,20 @@
 - 6
   - multi wan related modification
   - speed up the redirect action
+  - react practice
 - 7
+  - fix the problem of the 'Location' and 'Googole Maps' on top banner
+  - after login or logout, user do not need to press the confirm button
+  - do `$route.reload();` before `$location.url("/reboot");` to speed up the redirection
+  - react practice
 - 8
+  - remove the WAN Flow Control from 'System > Ethernet Ports'
+  - mantis issue
+    - 0000423: suggest to modify web GUI for WiFi
+    - 0000428: [WEB UI] sessionTTL login fail issue
+    - 0000431: [Lock PCIs] no check any PCIs, why i can apply Lock and unlock
+
+
+
+
 
