@@ -33,7 +33,16 @@
     - 0000423: suggest to modify web GUI for WiFi
     - 0000428: [WEB UI] sessionTTL login fail issue
     - 0000431: [Lock PCIs] no check any PCIs, why i can apply Lock and unlock
-
+- 11
+  - [Angular]remove the duplicate dependency injection
+  - correct the 'LAN > VLAN' page
+  - [M300]add the following 2 fields to 'wifi_ate' page:
+    - Set adaptive
+    - Set Sensitivity
+  - [M300]add 'RSSI' field at 'LTE > Serving Cell' web page
+- 12
+  - add 'GPS' related information into 'Status' page
+  - react practice:
 
 
 
