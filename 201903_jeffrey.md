@@ -43,6 +43,13 @@
 - 12
   - add 'GPS' related information into 'Status' page
   - react practice:
+- 13
+  - react practice:
+    - redirect to /signin route when the response.status of fetch is 401
+    - after signin ok, use history.goBack() to redirect to the previous route
+    - add SignOut component
+    - add 'Sign Out' button at Navigation component
+
 
 
 
