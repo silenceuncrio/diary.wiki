@@ -49,6 +49,11 @@
     - after signin ok, use history.goBack() to redirect to the previous route
     - add SignOut component
     - add 'Sign Out' button at Navigation component
+- 14
+  - add 'RSSI' field at 'LTE > Serving Cell' web page
+  - complete the missing action lables at 'LTE > SMS' web page
+  - the value of 'LTE Net Mode' comes from 'ICOS_shm_status_getInt(SHM_LTE_NET_MODE)' at 'LTE > APN1 Usage' and 'LTE > APN2 Usage' web page
+  - correct the 'LTE Net Mode' at 'LTE > APN1 Usage' and 'LTE > APN2 Usage' web page
 
 
 
