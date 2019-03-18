@@ -9,6 +9,7 @@
 | | | | | |-|-|
 |-|[04](20190304_jeffrey)|[05](20190305_jeffrey)|[06](20190306_jeffrey)|[07](20190307_jeffrey)|[08](20190308_jeffrey)|-|
 |-|[11](20190311_jeffrey)|[12](20190312_jeffrey)|[13](20190313_jeffrey)|[14](20190314_jeffrey)|[15](20190315_jeffrey)|-|
+|-|[18](20190318_jeffrey)|[19](20190319_jeffrey)|[20](20190320_jeffrey)|[21](20190321_jeffrey)|[22](20190322_jeffrey)|-|
 
 - 4
   - 寫 物聯網通訊技術剖析與市場趨勢 的心得報告
@@ -54,6 +55,8 @@
   - complete the missing action lables at 'LTE > SMS' web page
   - the value of 'LTE Net Mode' comes from 'ICOS_shm_status_getInt(SHM_LTE_NET_MODE)' at 'LTE > APN1 Usage' and 'LTE > APN2 Usage' web page
   - correct the 'LTE Net Mode' at 'LTE > APN1 Usage' and 'LTE > APN2 Usage' web page
+- 15
+  - [CGI]fix problem caused by Big-Endian
 
 
 
