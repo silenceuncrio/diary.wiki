@@ -58,6 +58,43 @@
   - correct the 'LTE Net Mode' at 'LTE > APN1 Usage' and 'LTE > APN2 Usage' web page
 - 15
   - [CGI]fix problem caused by Big-Endian
+- 18
+  - react practive:
+    - different Navigation view base on authUser
+    - use react context to keep the auth user information
+  - remove the follwoing options from 'Security Option' at 'WiFi Config' page:
+    - WPA-PSK(TKIP)
+    - WPA2-PSK(TKIP)
+    - WPA2(MIX)
+  - react practive: refactoring
+- 19
+  - react practice:
+    - refactoring `Function01` page
+    - while 'Sign Out' button be pressed
+      - invoke 'updateUser' at 'AuthUserContext'
+      - redirect to 'LandingPage'
+  - [CGI]fix problem caused by Big-Endian
+- 20
+  - react practice:
+    while sesstion timeout,
+    fetch() at the Function01Page will get response.status(401);
+    then it use `this.props.history.push(ROUTES.SIGN_IN)` to redirect to the Signin page.
+    now we can use `this.props.history.push(ROUTES.SIGN_IN, {info: "sesstion timeout"})`,
+    and SignIn page can use `this.props.history.location.state.info`
+    to display the information about why to redirect to Signin page.
+  - react practice:
+    - Function01: apply Higher-Order Components
+- 21
+  - react practice:
+    - abstract the logic of 'Fetcher' from functions
+- 22
+  - NA
+- 25
+- 26
+- 27
+- 28
+- 29
+
 
 
 
