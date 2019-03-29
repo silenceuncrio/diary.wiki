@@ -90,11 +90,64 @@
 - 22
   - NA
 - 25
+  - ask user to reboot to take effect while 'LTE Net Mode' changed at 'WAN > Priority' page
+  - add 'LTE Net Mode' at 'Status > WAN LTE'
+  - display Bridge or Router at `LTE APN1 / LTE APN2` panel title
+  - update the online user manual
 - 26
+  - remove 'system_led.h.html' included
 - 27
-- 28
-- 29
+  - add a profile '2_MANUFATURE' for manufacture purpose:
+    since this image will bve used at third party - yuncore,
+    so we need take off our own application.
 
+    the application open at this profile as following:
+    PROSRC_CLI
+    PROSRC_CONNMGR
+    PROSRC_LTE
+    PROSRC_GOBINET
+    PROSRC_SWITCH
+    PROSRC_2APN
+    QUECTEL_SEL
+
+    and currently we can see the following modem information:
+    ```
+    M330/status/sim# list
+     status       = unknown
+     operator     = Chunghwa Telecom
+     access       = FDD LTE
+     IMSI         = 466924196196795
+     number       =
+     band         = LTE BAND 7
+     EARFCN       = 3050
+     PLMN         = 46692
+     roaming      = NO
+     up-kbps      =
+     down-kbps    =
+     tx-rx-kbytes =
+     tx-rx-drop   =
+    ```
+  - turn on 'DEBUG' as default setting in profile '2_MANUFATURE'
+  - add PROSRC_LTE_PROSRC_YUNCORE_MANUFACTURE compiler flag:
+    - only turn on at profile '2_MANUFACTURE'
+  - about the profile '2_MANUFACTURE':
+    - login: root
+    - Password: <anything>
+    - remove the /www from rootfs
+    - do not init the web icos module
+- 28
+  - react practice: refactoring
+- 29
+  - about the profile '2_MANUFACTURE': CLI only support
+    - status
+      - sim
+    - system
+      - ethernet
+    - lte
+      - serving-cell
+    - mgmt
+      - info
+  - react practice: refactoring
 
 
 
