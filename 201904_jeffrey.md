@@ -12,8 +12,23 @@
 - 01
   - yuncore manufacture
 - 02
-  - yuncore manufacture
+  - wiki - manufacture at yuncore
+    - 簡介
+    - Firmware Images
+    - 怎麼來更新成 Proscend 提供的 Image
+      - Erase UBOOT ENV
+      - 燒錄 linux kernel image
+      - 燒錄 root file system image
+    - Proscend Manufacture Image
+    - Login
+    - Function Verify
+      - status sim list
+      - system ethernet status list
+      - lte serving-cell list
+      - mgmt info list
+    - S/N 與 MAC
 - 03
+  - react practice: refactoring
 - 08
 - 09
 - 10
