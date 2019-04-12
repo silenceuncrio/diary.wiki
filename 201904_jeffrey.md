@@ -30,10 +30,21 @@
 - 03
   - react practice: refactoring
 - 08
+  - M360
+    - use ICOS_CheckPrivilege to check web login
+    - speed up the redirect action: do `$route.reload();` before `$location.url();`
+  - solve issue 422 - redirect sometimes fail after login
+  - solve issue 437 - Model Name change to be read only (customer request)
 - 09
+  - how to - web ui for upgrade uboot
 - 10
+  - solve issue 460: web ui: add rssi into serving cell page
+  - study DNP3 Protocol
 - 11
+  - M360: use szModelName as the 'Model Name' at 'Management > Identification' web pag
+  - study DNP3 Protocol
 - 12
+  - study DNP3 Protocol
 
 
 
