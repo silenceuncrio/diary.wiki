@@ -10,6 +10,7 @@
 |-|[08](20190408_jeffrey)|[09](20190409_jeffrey)|[10](20190410_jeffrey)|[11](20190411_jeffrey)|[12](20190412_jeffrey)|-|
 |-|[15](20190415_jeffrey)|[16](20190416_jeffrey)|[17](20190417_jeffrey)|[18](20190418_jeffrey)|-|-|
 |-|[22](20190422_jeffrey)|[23](20190423_jeffrey)|[24](20190424_jeffrey)|[25](20190425_jeffrey)|[26](20190426_jeffrey)|-|
+|-|[29](20190429_jeffrey)|[30](20190430_jeffrey)| | | | | |
 
 - 01
   - yuncore manufacture
