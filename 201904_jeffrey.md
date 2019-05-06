@@ -110,6 +110,17 @@
   - [M330]準備一下 M330 的產測文件
   - [M300]feature/lighttpd
     - first example for fastcgi with lighttpd
+- 29
+  - [M300]feature/lighttpd
+    - 了解 lighttpd 提供的 URL Rewrites
+  - [M330]add 'WiFi > MAC Filter' web page
+  - [M330]add 'VLAN Isolation' field at 'VLAN' web page
+  - [M330]add 'IP Address Selection' field at 'Dynamic DNS' web page
+- 30
+  - [M300]feature/lighttpd
+    - 了解 lighttpd 提供的 URL Rewrites
+
+
 
 
 
