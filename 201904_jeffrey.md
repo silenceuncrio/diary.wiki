@@ -79,5 +79,37 @@
   - [M300]solve issue - 0000201: [QoS] shoud be hide "VLAN follow vid of" and "Class of Service" on LTE or WAN ETHERNET 
   - [M300]solve the problem at 'Step 3. LAN Setting' of Setting WizardDownstream mode
   - [M300]change a way to display review at setting wizard
+- 22
+  - [M330]add 'Firewall > Basic Rules'
+  - [M330]add 'Firewall > Basic Rules' for online user manual
+  - [M330]solve issue - 0000472: [web ui] plug in ETH WAN, but status web page no check
+  - [M330]add 'Firewall > Basic Rules'
+  - [M330]issue 0000481: user upgrade from v1.72 to v1.77, DUT hang on uboot
+- 23
+  - [M330]issue 0000481: user upgrade from v1.72 to v1.77, DUT hang on uboot
+  - [M330]patch uboot to 1.4
+    - solve the downgrade problem
+    - even V1.77 with mfgtool, after upgrade to V2.00, downgrade to V1.72 have no problem
+  - [M300]feature/lighttpd
+    - mongoose 從 6.9 升級到 6.14
+      - 這條路行不通
+    - 現有寫在 iwe 裡的 api 全部要想辦法改成 CGI 的形式
+- 24
+  - [M300]feature/lighttpd
+    - 試著在 M300 上 run fast cgi
+- 25
+  - [M300]use some animation to indicate the login status
+  - [M300]add `wifi_apsta.cgi?act=set` for setting wizard
+  - [M330]sync wifi related web ui from m300
+  - [M360]give more width for ssid input field
+  - [M330]give more width for ssid input field
+  - [M330]about the profile '2_MANUFACTURE': add CLI
+    - status
+      - gps
+- 26
+  - [M330]準備一下 M330 的產測文件
+  - [M300]feature/lighttpd
+    - first example for fastcgi with lighttpd
+
 
 
