@@ -48,8 +48,36 @@
   - study DNP3 Protocol
 - 12
   - study DNP3 Protocol
-
-
-
+- 15
+  - HTTPS unstable
+    - OpenEmbedded 上有現成的 lighttpd recipe
+- 16
+  - lighttpd
+    - [server.document-root](https://redmine.lighttpd.net/projects/lighttpd/wiki/Server_document-rootDetails)
+      - document-root of the webserver
+    - [server.modules option](https://redmine.lighttpd.net/projects/lighttpd/wiki/Server_modulesDetails)
+      - 怎麼 load CGI module
+    - [The CGI-Module](https://redmine.lighttpd.net/projects/lighttpd/wiki/Docs_ModCGI)
+      - 怎麼 使用 CGI module
+    - 成功 - CGI http://192.168.1.1/cgi-bin/dmz.cgi?act=config
+    - HTTPS 成功 - https://192.168.1.1/cgi-bin/dmz.cgi?act=config 
+    - git flow feature start lighttpd
+- 17
+  - add lighttpd to replace the current web server iweb(mongoose)
+    - lighttpd_1.4.36.bbappend
+      - `SRC_URI` - remove patch 0001-mod_cgi-buffers-data-without-bound.patch
+        - The patch uses internal API functions from older versions of lighttpd which don't exist in this version.
+      - RDEPENDS_${PN} - add lighttpd-module-cgi for mod_cgi.so
+      - INITSCRIPT_PARAMS - disable init script start link
+    - do not init the web module (iweb)
+    - do not send even ICOS_BOOTINIT_DONE to MODULE_WEB or the notify handler will start the iweb process
+  - [M300]issue 0000481: user upgrade from v1.72 to v1.77, DUT hang on uboot
+- 18
+  - [M300]issue 0000481: user upgrade from v1.72 to v1.77, DUT hang on uboot
+  - [M300]add CPU Temperature at status page
+  - [M300]solve issue - 0000200: [QoS web] choose subnet, Example: 192.168.1.5/24 issue
+  - [M300]solve issue - 0000201: [QoS] shoud be hide "VLAN follow vid of" and "Class of Service" on LTE or WAN ETHERNET 
+  - [M300]solve the problem at 'Step 3. LAN Setting' of Setting WizardDownstream mode
+  - [M300]change a way to display review at setting wizard
 
 
