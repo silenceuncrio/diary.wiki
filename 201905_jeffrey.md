@@ -22,8 +22,24 @@
   - [M300]solve issue 0000512: [Login] Login wrong password, it will hang up
   - [M300]solve issue 0000513: [Wizard] changr time zone, but reboot finished, time zone is still old
   - [M300]solve issue 0000511: [Wizard] change LAN IP and range, it will hang up
-
-
+- 6
+  - M300 feature/lighttpd
+    - 之前 cgi 使用的 jweb api 可以繼續使用
+    - 不過有些地方需要修改
+      - at FCGI_Accept() while loop, use FCGI_Finish() to replace exit()
+      - do not use cgiSetType() and cgiHeader() offered from libcgi, or nothing output
+  - [M330]customize the web ui for customer CTCU with BRAND_ID 12
+- 7
+  - M300 feature/lighttpd
+    - porting status.cgi
+      - cgi - /cgi-bin/status.cgi?act=status
+      - fcgi - /fcgi-bin/iweb.fcgi?app=status?act=status
+    - use lighttpd url rewrites to rewrite cgi-related request to fcgi-related request, for ex.
+      - before rewrite: REQUEST_URI="/cgi-bin/status.cgi?act=status"
+      - after rewrite:  REQUEST_URI="/fcgi-bin/iweb.fcgi?app=status&act=status"
+    - porting sntp.cgi
+      - cgi - /cgi-bin/status.cgi?act=status
+      - fcgi - /fcgi-bin/iweb.fcgi?app=status?act=status
 
 
 
