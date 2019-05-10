@@ -40,6 +40,26 @@
     - porting sntp.cgi
       - cgi - /cgi-bin/status.cgi?act=status
       - fcgi - /fcgi-bin/iweb.fcgi?app=status?act=status
+- 8
+  - M300 feature/lighttpd
+    - porting /api/ahoAmI
+      - cgi - /api/whoAmI?uuid=xxx
+      - fcgi = /fcgi-bin/iweb.fcgi?app=api&act=whoAmI
+    - use cgi_init_values() to get cookie into jweb.in.session;
+    - then whoAmI() can according to this value to responce as previous iweb
+- 9
+  - M300 feature/lighttpd
+    - implement the basic access control for app=sntp:
+      - act=help
+        - ATTVAL_SYSTEM_LEVEL1(guest)
+      - act=config
+        - ATTVAL_SYSTEM_LEVEL2(normal user)
+    - let `/api/whoAmI?uuid=0.xxxx` and `/api/login` apply the same rule of "URL rewrite"
+- 10
+  - M300 feature/lighttpd
+    - issue - 500 - Internal Server Error
+
+
 
 
 
