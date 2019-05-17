@@ -59,6 +59,51 @@
 - 10
   - M300 feature/lighttpd
     - issue - 500 - Internal Server Error
+- 13
+  - [M300 - https unstable] give up on fastcgi soluvtion with lighttpd; use cgi solution
+    - 500 - Internal Server Error
+    - no time to find out the problem
+  - [M300 - https unstable] use url rewirte to rewrite '/api/whoAmI?uuid=0.xxxx' to '/cgi-bin/api.cgi?act=whoAmI'
+    - implement '/cgi-bin/api.cgi?act=whoAmI'
+      - always reply "{ "name": "guest", "level": 0 }"
+    - add jweb.out.json.whoAmI()
+  - [M300 - https unstable] according to the session for authorization
+- 14
+  - [M300 - https unstable] 
+    - offer jweb.access.filter for multi-user with different level
+      - TBD: find user in session information and get the user level
+    - sntp.cgi use jweb.access.filter() for testing
+    - implement /cgi-bin/api.cgi?act=login
+      - TBD: create session
+      - TBD: set cookie
+  - [M330 - schedule reboot]
+    - porting from M300
+- 15
+  - [M330 - schedule reboot]
+    - testing
+    - online manual
+- 16
+  - M360 - web ui
+    - do not search neighbor PCIs again after 'Save for bootup locked'
+    - remove 'Locked PCIs' tab
+    - change wording 'Saved Locked PCIs' to 'Saved Locked PCI'
+    - change hint
+    - add a hint for 'LTE Net Mode' at 'LTE > Dual APN' page
+- 17
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
