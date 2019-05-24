@@ -91,20 +91,79 @@
     - change hint
     - add a hint for 'LTE Net Mode' at 'LTE > Dual APN' page
 - 17
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+- 20
+  - M300 - feature/lighttpd
+    - use jweb.access.filter in status.cgi
+    - implement jweb.api.logout()
+    - finish 'System > COM Ports'
+    - finish 'System > Logging'
+    - finish 'System > Alarm'
+  - M360 - UI
+    - change wording 'PCIs' to 'PCI', also the online manul
+    - chnage hint at 'LTE > Dual APN'
+- 21
+  - M300 - feature/lighttpd
+    - finish 'System > Ethernet'
+    - finish 'System > Modbus'
+    - finish 'System > Client List'
+    - finish 'WAN > Priority'
+    - finish 'WAN > Ethernet'
+    - finish 'LTE > LTE Config'
+    - finish 'LTE > GPS'
+    - finish 'LTE > Dual SIM'
+- 22
+  - M300 - feature/lighttpd
+    - finish 'LTE > Usage Display'
+    - finish 'LTE > SMS'
+    - finish 'LTE > Serving Cell'
+    - finish 'LTE > Lock PCIs'
+    - finish 'LTE > Lock Bands'
+    - finish 'LTE > Search Operators'
+    - finish 'LAN > IPv4'
+    - finish 'LAN > VLAN'
+    - finish 'LAN > Subnet'
+    - finish 'IP Routing > Static Route'
+    - finish 'IP Routing > RIP'
+    - finish 'IP Routing > OSPF'
+    - finish 'IP Routing > BGP'
+  - M330 - UI
+    - customize the web ui for customer HYTEC with BRAND_ID 53
+  - M360 - UI
+    - at 'LTE > Lock PCI', if user press 'Lock' without select any neighbors, return fail
+    - at 'LTE > Lock PCI', if user press 'Save for bootup locked' without selecting any neighbors, return fail
+    - no more the check symbol at WAN status to indicate the link status
+- 23
+  - M300 - feature/lighttpd
+    - do not specify a PATH for CGI scripts
+    - do not use jweb.access.filter at 'Status' page
+    - use the full path of `FilesJSON.sh` or cgi with lighttpd will fail
+    - finish 'VPN > Open VPN'
+    - finish 'VPN > IPSec'
+    - finish 'VPN > GRE'
+    - finish 'VPN > PPTP Server'
+    - finish 'VPN > L2TP'
+    - finish 'Firewall > Port Forwarding'
+    - finish 'Firewall > DMZ'
+  - M360 - UI
+    - if user apply without selecting any bands, return fail
+    - use lte0_proto_state and lte1_proto_state to decide the button for 'Connect Action'
+- 24
+  - M300 - feature/lighttpd
+    - finish 'Firewall > IP Filter'
+    - finish 'Firewall > IP Filter'
+    - finish 'Firewall > MAC Filter'
+    - finish 'Firewall > URL Filter'
+    - finish 'Firewall > NAT'
+    - finish 'Firewall > IPS'
+    - finish 'Service > SNMP'
+    - finish 'Service > TR069'
+    - finish 'Service > Dynamic DNS'
+    - finish 'Service > VRRP'
+    - finish 'Service > MQTT'
+    - finish 'Service > UPnP'
+    - finish 'Service > SMTP'
+    - finish 'Service > IP Alias'
+    - finish 'Service > QoS'
 
 
 
