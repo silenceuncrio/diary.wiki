@@ -165,6 +165,36 @@
     - finish 'Service > SMTP'
     - finish 'Service > IP Alias'
     - finish 'Service > QoS'
+- 27
+  - M330 - UI
+    - let 'Service > QoS' support interface 'WAN ETHERNET'
+    - change 'WPS Button' for multi SSID design
+    - re-design the 'WiFi > WiFi Config' for multi-SSID
+    - do not use the '-A' option when interface is not APN1 or APN2
+
+- 28
+  - M330 - UI
+    - re-design the 'WiFi > MAC Filter' for multi-SSID
+    - re-design the 'WiFi > Client List' for multi-SSID
+    - fine tune the progress bar of firmware upgrade
+    - use full layout when route is 'reboot' or 'wizard'
+  - M360 - UI
+    - fine tune the progress bar of firmware upgrade
+- 29
+  - M300 - feature/lighttpd
+    - finish 'Management > Identification' and 'Management > Administration'
+    - finish 'Management > Contacts / On Duty'
+    - finish 'Management > SSH'
+  - M330 - UI
+    - reduce the number of the SSID from 4 to 2
+    - fix the problem about 'wifi_apsta.cgi': loss to parse Mod_wifi_conf.port[i].basic.enable
+- 30
+  - M330 - UI
+    - check PROSRC_LTE_BRIDGE_ROUTER=y then display BRIDGE+ROUTER
+    - check PROSRC_LTE_ROUTER_ROUTER =y then display ROUTER+ROUTER
+- 31
+  - M300 - feature/lighttpd
+    - `Management > Firmware`
 
 
 
