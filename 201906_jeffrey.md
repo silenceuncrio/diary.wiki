@@ -34,6 +34,44 @@
       - /cgi-bin/api.cgi?act=DO_OFF
       - /cgi-bin/api.cgi?act=DO_PULSE
       - /cgi-bin/api.cgi?act=RESTORE_DO_ALARM
+- 11
+  - M300
+    - solve the problem about the icos module zebra init fail as following:
+    - change a way to display the signal image at top banner:
+      - sometimes the 'signal' parameter at 'vm.get_signal_img(signal)' will be 'undefined'
+      - current solution is that do not use function call at view template
+  - M330
+    - change a way to display the signal image at top banner:
+      - sometimes the 'signal' parameter at 'vm.get_signal_img(signal)' will be 'undefined'
+      - current solution is that do not use function call at view template
+- 12
+  - M300
+    - start a wiki for web ui training
+    - git flow feature publish for `feature/lighttpd`
+- 13
+  - M300
+    - ready for replace the iweb with lighttpd
+      - init MODULE_WEB at moduleInitAry[]
+      - send ICOS_BOOTINIT_DONE to MODULE_WEB
+      - Do not start the iweb when did = DID_HTTPD
+      - remove starting_once related logic
+      - no more invoke daemon_event()
+- 14
+  - M300
+    - replace the iweb with lighttpd at icos web module
+      - use web_x509_lighttpd.sh instead of web_x509.sh
+        - the arg for openssl command options `-keyout` and `-out` are different for iweb
+          - iweb_key.pem for `-keyout`
+          - iweb_cert.pem for `-out`
+        - but the arg for openssl command options `-keyout` and `-out` are the same for lighttpd
+          - lighttpd.pem for `-keyout` and `-out`
+        - prepare the x509 certificate at RAM first then move it to the NANDFLASH
+      - use `-D` command option to tell lighttpd don't go to background
+        - or after ICOS_ProcLaunch(), proc_msg_cb will be a problem
+      - before launch the lighttpd, prepare the configuraion for it base on icos web configuraion
+      - keep the same 2 daemon control but only use the daemon with id DID_HTTPS
+        - one lighttpd process can serve HTTP and HTTPS at the same time
+        - keep the same 2 daemon control at icos module save the implementing time
 
 
 
