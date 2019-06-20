@@ -73,6 +73,26 @@
       - keep the same 2 daemon control but only use the daemon with id DID_HTTPS
         - one lighttpd process can serve HTTP and HTTPS at the same time
         - keep the same 2 daemon control at icos module save the implementing time
+- 17
+  - M300 - feature/web_ui_intro
+    - web introduction 01
+- 18
+  - M300 - feature/lighttpd
+    - our lighttpd support IPv6 now
+  - M300 - feature/web_ui_intro
+    - web introduction 02
+  - M300 - release/v2.00
+    - change wording `ETH First` to `Auto` at
+  - M330 - release/v0.03
+    - change wording "LTE APN1 DNS" to "WAN DNS" at status page
+    - change wording `Auto (ETH -> LTE)` to `Auto`
+    - display the operator name without according to the value of vm.top.lte_cur_proto_state
+- 19
+  - M330 - feature/lighttpd
+    - use lighttpd to replace the current web server iweb(mongoose)
+- 20
+  - M330 - feature/lighttpd
+    - session management, login, logout and access filter
 
 
 
