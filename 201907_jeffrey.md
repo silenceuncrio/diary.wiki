@@ -7,6 +7,7 @@
 |日|一|二|三|四|五|六|
 |---|---|---|---|---|---|---|
 | |[01](20190701_jeffrey)|[02](20190702_jeffrey)|[03](20190703_jeffrey)|[04](20190704_jeffrey)|[05](20190705_jeffrey)|-|
+|-|[08](20190708_jeffrey)|[09](20190709_jeffrey)|[10](20190710_jeffrey)|[11](20190711_jeffrey)|[12](20190712_jeffrey)|-|
 
 
 
@@ -38,6 +39,11 @@
   - M330 - feature/lighttpd - replace the iweb with lighttpd at icos web module
 - 05
   - M360 - feature/lighttpd - use lighttpd to replace the current web server iweb(mongoose)
+- 08
+- 09
+- 10
+- 11
+- 12
 
 
 
