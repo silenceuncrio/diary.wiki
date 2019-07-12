@@ -40,10 +40,19 @@
 - 05
   - M360 - feature/lighttpd - use lighttpd to replace the current web server iweb(mongoose)
 - 08
+  - M360P - feature/lighttpd
+    - finish all web ui and related CGI
+  - M330 - develop - Merge branch 'feature/lighttpd' into develop
+  - M360P - develop - Merge branch 'feature/lighttpd' into develop
+  - M360P - develop - no more nginx package
 - 09
+  - 解析目前 HTTPS 用來建 key 的 /usr/sbin/icos/web_x509_lighttpd.sh
 - 10
+  - M330 - feature/wifi_sta
 - 11
+  - M300 - develop - use UBIFS file system image in mfgtools
 - 12
+  - M300 - develop - multiple upload files through web
 
 
 
