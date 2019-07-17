@@ -54,6 +54,16 @@
   - M300 - develop - use UBIFS file system image in mfgtools
 - 12
   - M300 - develop - multiple upload files through web
+- 15
+  - M330 - develop - add 'LTE > USSD' web page
+  - M300 - survey - Layer 2 Encapsulation over GRE (L2oGRE)
+  - M330 - develop - wanst.apply() need the information about the dns_static.apply()
+  - M300 - develop - wanst.apply() need the information about the dns_static.apply()
+- 16
+  - M300 - develop - offer CGI for batch upload used by openvpn
+- 17
+- 18
+- 19
 
 
 
