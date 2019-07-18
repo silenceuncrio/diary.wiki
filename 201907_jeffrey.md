@@ -62,7 +62,16 @@
 - 16
   - M300 - develop - offer CGI for batch upload used by openvpn
 - 17
+  - M360P - develop - add 'IP Address Selection' field at 'Service > Dynamic DNS' web page
+  - M330 - develop - CLI - remove 'mgmt production'
+  - M330 - develop - remove 'COM 2' option from 'COM Port' field at 'LTE > GPS Config' web page
+  - M330 - develop - chmod the following scrips to 755
+  - M330 - develop - remove 'COM Port' field at 'LTE > GPS Config' web page
 - 18
+  - M330 - release/v0.05 - add 'WAN > Health Check' page
+  - M330 - release/v0.05 - use compile option 'PROSRC_DNS' to compile in/out the 'WAN > Health Check' function
+  - M330 - release/v0.05 - add the online manual for 'WAN > Health Check'
+  - M330 - release/v0.05 - remove wording '(Ethernet > WAN WiFi > LTE)' from the hint at 'WAN > Health Check'
 - 19
 
 
