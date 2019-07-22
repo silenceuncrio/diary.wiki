@@ -9,6 +9,7 @@
 | |[01](20190701_jeffrey)|[02](20190702_jeffrey)|[03](20190703_jeffrey)|[04](20190704_jeffrey)|[05](20190705_jeffrey)|-|
 |-|[08](20190708_jeffrey)|[09](20190709_jeffrey)|[10](20190710_jeffrey)|[11](20190711_jeffrey)|[12](20190712_jeffrey)|-|
 |-|[15](20190715_jeffrey)|[16](20190716_jeffrey)|[17](20190717_jeffrey)|[18](20190718_jeffrey)|[19](20190719_jeffrey)|-|
+|-|[22](20190722_jeffrey)|[23](20190723_jeffrey)|[24](20190724_jeffrey)|[25](20190725_jeffrey)|[26](20190726_jeffrey)|-|
 
 
 
@@ -73,6 +74,22 @@
   - M330 - release/v0.05 - add the online manual for 'WAN > Health Check'
   - M330 - release/v0.05 - remove wording '(Ethernet > WAN WiFi > LTE)' from the hint at 'WAN > Health Check'
 - 19
+- 22
+- 23
+- 24
+- 25
+- 26
+
+
+
+
+
+
+
+
+
+
+
 
 
 
