@@ -75,9 +75,27 @@
   - M330 - release/v0.05 - remove wording '(Ethernet > WAN WiFi > LTE)' from the hint at 'WAN > Health Check'
 - 19
 - 22
+  - M330[develop] - add 'Management > FOTA' web page: finished
+  - M330[develop] - add fota status at 'Management > Identification' web page while PROSRC_FOTAD defined
+  - M300[feature/hinet_evaluate] - add profile for feature/hinet_evaluate
 - 23
+  - M330[develop] - at 'WAN > WiFi STA': add Scan Table
+  - M330[release/v0.05] - correct the `api/login` handler because some profile with user/pass = admin/<empty>
+  - M300[develop] - correct the `api/login` handler because some profile with user/pass = admin/<empty>
+  - M360[develop] - correct the `api/login` handler because some profile with user/pass = admin/<empty>
 - 24
+  - M330[release/v0.05] - add online manual: LTE > USSD
+  - M300[feature/hinet_evaluate] - add icos module MODULE_GRE_2G: support 2 GRE tunnels
+  - M300[feature/hinet_evaluate] - add CGI for icos module MODULE_GRE_2G
+  - M300[feature/hinet_evaluate] - add 'VPN > GRE' page: first step
+  - M300[feature/hinet_evaluate] - finish 'VPN > GRE' page
 - 25
+  - M300[feature/hinet_evaluate] - copy the content of the profile from 4_CTCU to 18_HINET_EVALUATE
+  - M300[develop] - Merge branch 'feature/hinet_evaluate' into develop
+  - M300[develop] - at all profiles: for GRE
+  - M330[release/v0.05] - improve the firmware upgrade via HTTP/HTTPS
+  - M300[develop] - update the GRE connection number at 'Status' page
+  - M330[release/v0.05] - add 'active-image' field at cli path 'mgmt info list'
 - 26
 
 
