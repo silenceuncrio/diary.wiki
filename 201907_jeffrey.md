@@ -98,17 +98,22 @@
   - M300[develop] - update the GRE connection number at 'Status' page
   - M330[release/v0.05] - add 'active-image' field at cli path 'mgmt info list'
 - 26
-
-
-
-
-
-
-
-
-
-
-
+  - 遇到 `## Error: "bootcmd_v1.3" not defined` 的問題的客戶
+    - 已經透過 anydesk 以及 email 協助處理完畢
+- 29
+  - M300[develop] - turn on 'PROSRC_CUSTOMIZE' for customizing 'Logo' and 'CFile' at some profiles
+  - M300[develop] - improve the firmware upgrade via HTTP/HTTPS
+- 30
+  - M330[develop] - at 'IP Routing > OSPF', add the maxlength validator to the 'key' field
+  - M330[develop] - at 'IP Routing > OSPF', add the min and max validator to the 'Cost' field
+  - M330[hotfix/v0.05] - indicate the firmware uploading finish at the end of firmware upgrade
+- 31
+  - M330[develop] - use absolute path '/usr/sbin/ip' and '/sbin/ifconfig' at 'RouteStatus.sh'
+  - M330[develop] - at 'IP Routing > RIP', add the maxlength validator to the 'key' field
+  - M330[develop] - at 'IP Routing > RIP', add the min and max validator to the 'Key ID' field
+  - M330[develop] - at 'IP Routing > OSPF', add the min and max validator to the 'Key ID' field
+  - M330[release/v0.06] - implement multi-user for web ui
+  - M300[develop] - add 'WAN > Health Check' page
 
 
 
