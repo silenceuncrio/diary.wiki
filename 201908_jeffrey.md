@@ -17,8 +17,13 @@
   - M330[release/v0.06] - limit the max-height of top banner and give it a 'overflow-y: auto'
 - 02
 - 05
+  - M330[release/v0.06] - add the Customize function for user to use their own logo
 - 06
+  - M300[develop] - fine tune 'IP Routing > RIP' and 'IP Routing > OSPF'
+  - M330[release/v0.06] - use setenv module in lighttpd to specify a PATH for CGI scripts
 - 07
+  - M330[release/v0.06] - correct the duplicate 'ng-show' at 'Management > Firmware' web page
+  - M330[release/v0.06] - while BRAND_ID == 53(HYTEC), user level only have 'Administrator'
 - 08
 - 09
 
