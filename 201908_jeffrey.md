@@ -25,7 +25,9 @@
   - M330[release/v0.06] - correct the duplicate 'ng-show' at 'Management > Firmware' web page
   - M330[release/v0.06] - while BRAND_ID == 53(HYTEC), user level only have 'Administrator'
 - 08
+  - 事假
 - 09
+  - 颱風假
 
 
 
