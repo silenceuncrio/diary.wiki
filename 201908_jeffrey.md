@@ -28,6 +28,26 @@
   - 事假
 - 09
   - 颱風假
+- 12
+  - M330 - 014B00000062E95B - 出貨準備
+  - 新人面試 - web 考題
+  - M330 - All modules related to OpenSSl need to check (new 1.0.2)
+- 13
+  - M300[develop] - limit the max-height of top banner and give it a 'overflow-y: auto'
+  - M360P[develop] - limit the max-height of top banner and give it a 'overflow-y: auto'
+  - M330[release/v0.06] - fix multi user related issue
+  - M300[develop] - fix multi user related issue:
+  - M330[release/v0.06] - according to PROSRC_GNSS and PROSRC_GNSS_LAB to display LTE > GPS Config'
+- 14
+  - M330 - 014B00000062E95E- 出貨準備
+  - M330[release/v0.06] - offer the following web api to control DO
+  - M330[develop] - add 'Management > Web' for user to change the HTTP/HTTPS port
+  - M330[develop] - use status.scan_count to force the length of status.scan_list
+  - M330[develop] - use status.scan_count to force the length of status.scan_list in the CGI
+- 15
+  - M330 - 014B00000062E95F- 出貨準備
+- 16
+  - M330[develop] - finish 'WAN > WiFi STA' web page
 
 
 
