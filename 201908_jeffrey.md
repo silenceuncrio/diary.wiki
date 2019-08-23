@@ -49,6 +49,23 @@
   - M330 - 014B00000062E95F- 出貨準備
 - 16
   - M330[develop] - finish 'WAN > WiFi STA' web page
+- 19
+  - study Linux Advanced Routing & Traffic Control HOWTO
+- 20
+  - M300[release/v2.01] - add 'lte reboot' field at 'LTE > Dual SIM' page
+  - M330[develop] - add 'lte reboot' field at 'LTE > APN Config' page
+- 21
+  - M330[develop] - add wizard
+- 22
+  - M300[release/v2.01] - add 'IP Routing > Policy Route' web page
+  - M330[develop] - correct the duplicate 'ng-show' at 'Service > QoS' web page
+  - M330[develop] - about wizard
+  - M300[release/v2.01] - clean all policyRT_Item[] before apply them
+- 23
+  - M330[develop] - about wizard: modify review setting
+  - M330[develop] - correct typo at 'Firewall > IP Filter'
+  - M300[release/v2.01] - correct typo at 'Firewall > IP Filter'
+  - M360P[develop] - correct typo at 'Firewall > IP Filter'
 
 
 
