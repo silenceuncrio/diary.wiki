@@ -67,8 +67,21 @@
   - M330[develop] - correct typo at 'Firewall > IP Filter'
   - M300[release/v2.01] - correct typo at 'Firewall > IP Filter'
   - M360P[develop] - correct typo at 'Firewall > IP Filter'
-
-
-
+- 26
+  - M300[release/v2.01] - correct the gwip in ng-repeat <tr>
+  - M300[release/v2.01] - GRE: listen to the event to set the gre link up/down
+- 27
+  - M330[develop] - correct the syntax or IE will fail to open the 'WiFi STA' page
+  - M300[release/v2.01] - add 'LTE Health Check' at 'WAN > Health Check' web page
+- 28
+  - M330[develop] - testing leaflet for GPS track drawing
+  - M300[release/v2.01] - GRE: listen to the following events to set the gre link up/down
+- 29
+  - M330[develop] - testing leaflet for GPS track drawing: leaflet 0103
+  - M330[develop] - testing leaflet for GPS track drawing: leaflet 0105
+  - M330[develop] - testing leaflet for GPS track drawing: leaflet 0502
+  - M330[develop] - testing leaflet for GPS track drawing: leaflet 0300
+  - M330[develop] - testing leaflet for GPS track drawing: leaflet 0306
+- 30
 
 
