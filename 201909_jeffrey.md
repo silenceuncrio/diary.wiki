@@ -33,6 +33,20 @@
   - M330[develop] - add 'LTE > GPS Track'
   - M330[develop] - jweb.j.to_int do not handle differently with Big-Endian or Little-Endian
 - 06
+- 09
+  - M300[release/v2.01] - display 'LTE > GPS' when PROSRC_GNSS and PROSRC_GNSS_LAB all turn on
+  - M330[develop] - if 'Work As' 'Static IPv4', force 'dns4_from' to 1(User Defined)
+- 10
+  - M360P[release/v1.04] - add 'lte reboot' field at 'LTE > Dual APN' page
+  - M360P[release/v1.04] - add 'Management > Web' for user to change the HTTP/HTTPS port
+- 11
+  - M360P[release/v1.04] - now our web module supports 4 modes: Off, HTTP, HTTPS and Both
+  - M330[develop] - read config from web.ini at boot time
+  - M360P[release/v1.04] - no more workaround needed since we do not use iweb anymore
+
+
+
+
 
 
 
