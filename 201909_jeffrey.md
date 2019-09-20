@@ -43,7 +43,24 @@
   - M360P[release/v1.04] - now our web module supports 4 modes: Off, HTTP, HTTPS and Both
   - M330[develop] - read config from web.ini at boot time
   - M360P[release/v1.04] - no more workaround needed since we do not use iweb anymore
-
+- 16
+  - M360P[release/v1.04] - add 'Firewall > Basic Rules'
+  - M330 - GPS Track Server
+- 17
+  - M360P[release/v1.04] - at 'Firewall > Basic Rule', display the error message while apply fail
+  - M360P[release/v1.04] - at 'Firewall > Basic Rule', display the error message while apply fail
+  - M330 - GPS Track Server
+- 18
+  - M300[develop] - remind user the interval of LTE continuous link down times
+  - M330[develop] - remind user the interval of LTE continuous link down times
+  - M360[release/v1.04] - remind user the interval of LTE continuous link down times
+  - M330[develop] - add the 'time' field at 'GPS' panel of 'Status' page
+  - M330 - GPS Track Server
+- 19
+  - M360P[release/v1.04] - user friendly the 'Firewall > Basic Rules' page according to the configuration logic
+  - M330[develop] - fix the problem about the 'Time' field at 'GPS' panel at 'Status' page
+  - M330 - GPS Track Server
+- 20
 
 
 
