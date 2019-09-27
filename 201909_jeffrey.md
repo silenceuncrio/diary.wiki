@@ -62,9 +62,22 @@
   - M330[develop] - fix the problem about the 'Time' field at 'GPS' panel at 'Status' page
   - M330 - GPS Track Server
 - 20
-
-
-
+- 23
+  - M330[develop] - display 'LTE Net Mode' field at 'WAN > Priority' only when PROSRC_LTE_PPP1_ONLY flag is not defined
+  - M330[release/v0.07] - display the map only when we get the GPS information at 'LTE > GPS Track' page
+  - M330[release/v0.07] - change wording 'kbit/s' to 'kbits/s' at 'Service > QoS' page
+  - M360P[release/v1.04] - add 'State' field at 'LTE > Serving Cell' page
+- 24
+  - M330 - GPS Track Server 
+- 25
+  - m330[release/v0.07] - remove the entry points at menu - testing for gps track
+  - m330[release/v0.07] - add 'State' field at 'LTE > Serving Cell' page
+  - m330[release/v0.07] - do not display 'VPN' menu if nothing there by some weird profile
+- 26
+  - M330 - GPS Track Server 
+- 27
+  - M300[release/v2.02] - add the 'time' field at 'GPS' panel of 'Status' page
+  - M300[release/v2.02] - add 'State' field at 'LTE > Serving Cell' page
 
 
 
