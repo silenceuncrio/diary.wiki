@@ -27,13 +27,19 @@
   - M330[develop] - display 'LTE Net Mode' when 'WAN Priority' is 'WiFi Only'
   - M330[develop] - The Step 2. WAN Setting of 'Setting Wizard' now support 'WiFi Only' WAN Priority option
 - 04
-
-
-
-
-
-
-
+- 07
+  - M330[release/v0.07] - at 'LTE > GPS Track'
+    - fix the problem about Latitude and Longitude are empty
+    - thinner the track path
+  - M330[release/v0.07] - let 'LTE > GPS Track' open in new tab
+  - M330[release/v0.07] - bigger the size of 'LTE > GPS Track'
+- 08
+  - M330[release/v0.07] to yuncore - 014B00000072EA20_manufacture
+- 09
+  - M330[develop] - add 'IP Routing > Policy Route' web page
+  - M330[develop] - add 'Service > ECMP' web page
+  - M330[release/v0.07] - add the online manual for 'LTE > GPS Track'
+  - M330[release/v0.07] - higher the map at 'LTE > GPS Track'
 
 
 
