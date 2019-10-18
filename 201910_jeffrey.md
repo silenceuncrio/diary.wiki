@@ -42,10 +42,25 @@
   - M330[release/v0.07] - add the online manual for 'LTE > GPS Track'
   - M330[release/v0.07] - higher the map at 'LTE > GPS Track'
 - 14
+  - M330[release/v0.08] - correct the ambiguity after merge branch 'release/v0.07' to 'develop'
+  - M330[release/v0.08] - correct the apply logic of gre module
+  - M330[release/v0.08] - use 'Health Check Internal Service' to indicate the status to MODULE_ECMP
 - 15
+  - M330[release/v0.08] - correct the problem about the version number constant - bigger than 7
+  - M330[release/v0.08] - use ICOS_msg_sendto() after ICOS_BOOTINIT_DONE
 - 16
+  - M330[release/v0.08] - at 'IP Routing > Policy Route', use 2 nav: 'Setting' and 'Status'
+  - M330[release/v0.08] - hide the 'Type' field from 'Config' nav of 'LTE > GPS'
 - 17
+  - M330[release/v0.08] - use 'signal_icon' instead of 'signal_level' at 'WAN > WiFi STA' page to indicate the signal
+  - M330[release/v0.08] - display the error message when apply fail at 'Service > ECMP'
+  - M330[release/v0.08] - add 2 panels at 'Status' page: 'WAN WiFi' and 'WiFi AP'
+  - M330[release/v0.08] - wrap panels by related flag at 'Status' page
+  - M330[release/v0.08] - display information base on current default gateway interface
 - 18
+  - M330[release/v0.08] - change the range of 'Interval' to (10 ~ 3600 Seconds) at 'LTE > GPS' page
+  - M330[release/v0.08] - use small picture(png) to indicate the wifi signal at 'WAN > WiFi STA'
+  - M330[release/v0.08] - use small picture(png) to indicate the wifi signal at top babber
 
 
 
