@@ -62,6 +62,27 @@
   - M330[release/v0.08] - change the range of 'Interval' to (10 ~ 3600 Seconds) at 'LTE > GPS' page
   - M330[release/v0.08] - use small picture(png) to indicate the wifi signal at 'WAN > WiFi STA'
   - M330[release/v0.08] - use small picture(png) to indicate the wifi signal at top babber
+- 21
+  - M330[release/v0.08] - append a random value to the request to prevent the cache problem at IE browser
+  - M330[release/v0.08] - force the mtu of gre tunnel interface to 1400 (default is 1500 - 24 = 1476)
+  - M330[release/v0.08] - use SHM_ID - SHM_FIRMWARE_UPGRADING to indicate the status of the firmware upgrade
+  - M330[release/v0.08] - at schedule-reboot module, each type:
+    - interval
+      - use ICOS_shm_status_getInt(SHM_FIRMWARE_UPGRADING) to decide whether reboot or not
+    - 'Per Day', 'Per Week' and 'Per Month'
+      - modify 'schedule_reboot.sh'
+        - refer to existence of '/tmp/fwupgrading'to decide whether reboot or not
+  - M330[release/v0.08] - at FirmwareUpgrade.sh
+    - use a file to indicate that firmware is upgrading currently
+- 22
+  - M330[release/v0.08] - while applying GRE, take a rest before send messages
+  - M330[release/v0.08] - update the number of GRE connection after event ICOS_WAN_GATEWAY_UPDATE
+- 23
+  - GPS Track Server
+- 24
+  - GPS Track Server
+- 25
+  - GPS Track Server
 
 
 
