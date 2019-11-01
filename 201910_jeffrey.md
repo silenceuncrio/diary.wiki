@@ -84,6 +84,18 @@
   - GPS Track Server
 - 25
   - GPS Track Server
+- 28
+  - M330[release/v0.08] - add 'DO' panel at 'Status' page
+  - GPS Track Server
+- 29
+  - M360P - Avoid partition is empty from production line
+- 30
+  - uboot-m360[master] - Before uboot bring up the system via Flash, uboot should verify each image at each slot first
+  - M360P[release/v1.05] - correct the problem about the bootloader version at 'Identification' page
+  - M360P[release/v1.05] - update the release note about the modification of bootloader
+- 31
+  - M360P[release/v1.05] - offer a 2 generation gre module which support up to 12 tunnels
+  - M360P[release/v1.05] - shorten the rest time between apply each 'active' gre tunnel
 
 
 
