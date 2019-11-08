@@ -11,5 +11,23 @@
 
 
 
+---
+
+
+- 01
+- 04
+  - M330[release/v0.08] - update the number of GRE connection while apply
+  - M360P[release/v1.05] - add 'Management > FOTA' page
+  - M300[develop] - add 'Management > FOTA' page
+- 05
+  - M330[release/v0.08] - clean all policyRT_Item[] before apply them
+- 06
+  - GPS Track Server
+- 07
+  - gps_track_server - use Docker Compose to define and running the application which include 2 container
+- 08
+
+
+
 
 
