@@ -29,7 +29,14 @@
 - 07
   - gps_track_server - use Docker Compose to define and running the application which include 2 container
 - 08
-
+- 27
+  - M300[release/v2.02] - just call 'reboot' at _coldreboot() and _load_factory_and_reboot()
+- 28
+  - M300[release/v2.02] - correct the time options for custom schedule at 'FOTA'
+  - M360P[release/v1.05] - correct the time options for custom schedule at 'FOTA'
+  - m330[release/v0.08] - correct the time options for custom schedule at 'FOTA'
+- 29
+  - M360P[release/v1.05] - Display the software MCSV for both image in dual image slot a and slot b
 
 
 
