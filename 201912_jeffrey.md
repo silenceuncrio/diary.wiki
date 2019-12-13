@@ -21,6 +21,19 @@
   - m330[release/v0.08] - add 'Connect Order' for 'WAN > Priority' page
 - 06
   - m330[release/v0.08] - add the note at 'LTE > APN1 Usage' page only for profile 'HYTEC/2_HYTEC_KOREA'
+- 09
+  - m330[release/v0.08] - TTL default time is 15 minutes - only for profile 'HYTEC/2_HYTEC_KOREA'
+  - m330[release/v0.08] - HTTP default port from 80 to 7733 - only for profile 'HYTEC/2_HYTEC_KOREA'
+- 10
+  - m330[release/v0.08] - add the brand logo for profile 'HYTEC/2_HYTEC_KOREA'
+- 11
+  - m330[release/v0.08] - add 'Recover APN1' field at 'LTE > APN Config' web page
+  - m330[release/v0.08] - 2 more actions at 'LTE > SMS': 'Change APN' and 'Reset Modem'
+- 12
+  - gre tunnel keepalive 實驗
+- 13
+  - gre tunnel keepalive 實驗
+
 
 
 
