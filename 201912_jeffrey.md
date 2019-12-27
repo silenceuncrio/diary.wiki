@@ -35,7 +35,10 @@
   - gre tunnel keepalive 實驗
 - 13
   - gre tunnel keepalive 實驗
-
+- 26
+  - m330[release/v0.08] - porting the 'Data Limitation' from M300
+- 27
+  - m330[release/v0.08] - modify the cgi according compile flag PROSRC_FOTAD
 
 
 
