@@ -40,6 +40,12 @@
   - m330[release/v0.08] - porting the 'Data Limitation' from M300
 - 27
   - m330[release/v0.08] - modify the cgi according compile flag PROSRC_FOTAD
+- 30
+  - m330[release/v0.08] - trigger wifi_apsta.cgi?act=status&index=0 at the beginning while 'WiFi > Client' List page opened
+  - M300[release/v2.02] - at WAN > Priority, if apply with 'WAN Priority' changed, remind the user to reboot to take effect
+- 31
+  - gre tunnel keepalive 實驗
+
 
 
 
