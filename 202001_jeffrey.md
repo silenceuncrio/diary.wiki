@@ -19,10 +19,16 @@
 - 03
   - m330[release/v0.08] - add 'disconnect' for 'Manage Known WiFi Networks' at 'WAN > WiFi STA' web page
 - 06
+  - m330[release/v0.08] - at 'WAN > WiFi STA' web page, do not get the status until vm.status.scan_count != 0
 - 07
-- 07
+  - m330[release/v0.08] - implement grek - GRE Tunnel Keepalive
+  - m330[release/v0.08] - add 'Country Code' field at 'WAN > WiFi STA' web page
 - 08
+  - m330[release/v0.08] - suitable label for different priority at 'WAN > Priority' web page
+  - M300[release/v2.02] - offer a checkbox to control whether auto show the setting wizard at 'Management > Administration' page
+- 09
 - 10
+  - m330[release/v0.08] - GRE support tunnel keepalive
 
 
 
