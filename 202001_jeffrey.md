@@ -18,6 +18,11 @@
   - m330[release/v0.08] - new field 'Service Name' at 'PPPoE Client Configuration' section also for 'setting wizard' web page
 - 03
   - m330[release/v0.08] - add 'disconnect' for 'Manage Known WiFi Networks' at 'WAN > WiFi STA' web page
+- 06
+- 07
+- 07
+- 08
+- 10
 
 
 
