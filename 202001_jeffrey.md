@@ -31,10 +31,20 @@
 - 10
   - m330[release/v0.08] - GRE support tunnel keepalive
 - 13
+  - GRE tunnel keepalive 整合測試
+  - m330[release/v0.08] - correct the title of GRE edit web page
 - 14
+  - m330[release/v0.08] - handle keepalive request by ourself when gre interface down
+  - m330[release/v0.08] - apply gre while receive event ICOS_WAN_GATEWAY_UPDATE
 - 15
+  - m330[release/v0.08] - refactoring the 'WAN DNS' at status page
+  - m330[release/v0.08] - broadcast event when gre interface up/down
+  - m330[release/v0.08] - while receive event ICOS_WETH_LINK_UP, apply gre again
+  - m330[release/v0.08] - in gre, use event ICOS_WAN_IP_UPDATE to replace ICOS_WAN_GATEWAY_UPDATE and ICOS_WETH_LINK_UP
 - 16
+  - prepare the working environment for m350
 - 17
+  - prepare the working environment for m350
 
 
 
