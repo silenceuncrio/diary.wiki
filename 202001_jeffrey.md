@@ -47,6 +47,17 @@
   - prepare the working environment for m350
 - 17
   - prepare the working environment for m350
+- 20
+  - M350 web server
+  - M300[release/v2.02] - apply the same web ui to CID 80(PLANET2) with CID 2(PLANET)
+- 21
+  - m330[release/v0.08] - apply the 'Easy Web UI' for profile HYTEC/2_HYTEC_KOREA
+  - m330[release/v0.08] - add 'Diagnosis > TTY2TCP' web page
+  - m330[release/v0.08] - correct the icon at the title of 'Diagnosis > TTY2TCP' web page
+- 22
+  - m330[release/v0.08] - turn off PROSRC_CUSTOMIZE on all profile
+  - m330[release/v0.08] - give a hyperlink to the allnet website on the logo at the top banner
+  - M300[release/v2.02] - CID 0002 can upgrade to CID 0080
 
 
 
