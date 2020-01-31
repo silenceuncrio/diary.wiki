@@ -58,6 +58,11 @@
   - m330[release/v0.08] - turn off PROSRC_CUSTOMIZE on all profile
   - m330[release/v0.08] - give a hyperlink to the allnet website on the logo at the top banner
   - M300[release/v2.02] - CID 0002 can upgrade to CID 0080
+- 30
+  - m350[develop] - add the setenv module for lighttpd
+  - m350[develop] - start the web by itself
+- 31
+  - m350[develop] - nomore send ICOS_BOOTINIT_DONE event to web by itself
 
 
 
