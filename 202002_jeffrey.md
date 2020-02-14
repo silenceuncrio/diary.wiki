@@ -93,14 +93,15 @@
   - M300 - issue 0000914: online manual opened via ie without the ability to adjust window screen size
   - M360P[release/v1.06] - change wording from "Modem Status" to "SIM Status" to avoid customer confusion
   -  PI Amit skype 求助
-    - is there any option to check the status of BGP in M360-P
-      - telnet localhost 2605 - quagga cli
-      - show bgp neighbors
-      - BGP state = Established - working fine
-      - Amit - state is 'Active'
-        - If the router was unable to establish a successful TCP session, then it ends up in the Active state.
-    - 後來 Amit 沒說怎麼解決的
-    - teamviewer 剛開起來他就說 - ok now connection established
+    > Amit: is there any option to check the status of BGP in M360-P  
+    > Jeffrey: telnet localhost 2605 - quagga cli  
+    >   show bgp neighbors  
+    >    BGP state = Established - working fine  
+    > Amit: state is 'Active'  
+    > Jeffrey: If the router was unable to establish a successful TCP session, then it ends up in the Active state.  
+    > ...  
+    > <後來 Amit 沒說怎麼解決的>  
+    > <teamviewer 剛開起來他就說 - ok now connection established>  
 - 14
 
 
