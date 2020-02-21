@@ -104,8 +104,54 @@
     > <後來 Amit 沒說怎麼解決的>  
     > <teamviewer 剛開起來他就說 - ok now connection established>  
 - 14
+  - M360[release/v1.06] - adjust the size of key[] from 17 to 20
+    ```
+    The functions snprintf() and vsnprintf() write at most size bytes (including the terminating null byte ('\0')) to str.
+    so if we want to offer a key with maxlength 16
+    the length of c structure should be 16+1 (including the terminating null byte)
+
+    but from c compiler point of view
+    a number which is a multiple of 4 is good for compiler optimization
+    so we choose 20 not 17
+    ```
 - 17
+  - m350[develop] - 'SIM Status' at status page supports more values:
+    - Modem Lock - modem lock because wrong sim card
+    - Unblock Fail - SIM unblock fail
+    - Illegal - SIM illegal
+  - m350[develop] - correct the size of SIM_STATUS_KEY or the status with id more than the size will fail the cgi
+  - M300 - 0000698: sometimes lost apply button
+    - update
+  - M330 - 0000918: after apply ok with 'Work As' field changed, sometimes the value will be kept the old one
+  - m350[develop] - add 'Carrier Aggregation Info' at 'LTE > Serving Cell' page
+    - according to LTE module (ca_info.num)
+  - M300[develop] - 'SIM Status' at status page supports more values:
+    - Unblock Fail - SIM unblock fail
+    - Illegal - SIM illegal
+  - m330[develop] - 'SIM Status' at status page supports more values:
+    - Modem Locked - modem lock because wrong sim card
+    - Unblock Fail - SIM unblock fail
+    - Illegal - SIM illegal
+  - M360P[develop] - 'SIM Status' at status page supports more values:
+    - Modem Locked - modem lock because wrong sim card
+    - Unblock Fail - SIM unblock fail
+    - Illegal - SIM illegal
+  - m350[develop] - change wording "Modem Lock" to "Modem Locked"
+    - same with the other model
 - 18
+  - m350[develop] - [workaround]sleep a while in connmgr.cgi?act=chg_wproto_apply
+    ```
+    icos module connmgr use ICOS_msg_sendto_opt() to handle this apply
+    so the real handler of this apply is the message receiver
+    we do not know how soon the message arrive and the receiver done its job
+    so sleep here, let the message fly a while...
+    ```
+  - issue - 0000919: [GPS config] Lost TCP Server - M300
+    - resolved
+  - M300[develop] - sync the 'LTE > GPS' web page from m330
+  - issue - 0000914: online manual opened via ie without the ability to adjust window screen size
+    - 知道如何解
+  - M300[develop] - porting 'LTE > GPS Track' web page from m330
 - 19
 - 20
 - 21
